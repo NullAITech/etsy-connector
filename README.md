@@ -4,7 +4,7 @@
 
 Local-first Etsy Open API v3 and Print-on-Demand seller workstation: REST API, CLI, Braille TUI, and Model Context Protocol bridge.
 
-[![Version](https://img.shields.io/badge/version-2.7.0-blue?style=flat-square)](https://github.com/1nc0gn30/etsy-connector)
+[![Version](https://img.shields.io/badge/version-2.7.0-blue?style=flat-square)](https://github.com/NullAITech/etsy-connector)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](./LICENSE)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-informational?style=flat-square)](./pyproject.toml)
 [![Port](https://img.shields.io/badge/loopback-127.0.0.1:8108-lightgrey?style=flat-square)](./server.py)
@@ -141,5 +141,5 @@ Covers REST routes and guards (`tests/test_api.py`), bind host (`tests/test_bind
 ## License and Support
 
 - MIT License — see [LICENSE](./LICENSE).
-- Engineered by Neal Frazier Tech (@1nc0gn30) · NullAI Platform — [GitHub](https://github.com/1nc0gn30/etsy-connector) · [NullAI](https://nullai.tech)
+- Engineered by Neal Frazier Tech (@1nc0gn30) · NullAI Platform — [GitHub](https://github.com/NullAITech/etsy-connector) · [NullAI](https://nullai.tech)
 - Optional support: [Buy Us a Coffee (Stripe)](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X) · Solana tip: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
